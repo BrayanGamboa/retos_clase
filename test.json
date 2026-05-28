@@ -1,0 +1,59 @@
+[
+  {
+    "aplent_id": "989abaf2-c79c-4bcb-9972-b2cc23b97b47",
+    "bounce_classification": "Mailbox Unavailable",
+    "email": "gabyescobar52@gmail.com",
+    "event": "bounce",
+    "factura_electronica_id": "1758",
+    "ip": "149.72.231.5",
+    "reason": "452 4.2.2 The recipient's inbox is out of storage space. Please direct the recipient to https://support.google.com/mail/?p=OverQuotaTemp 6a1803df08f44-89a65d04903si106151536d6.235 - gsmtp",
+    "sg_event_id": "Ym91bmNlLTAtNDgxMTU5LTdvbHV2TWEyUldPWG5acVUzN2RrMHctMA",
+    "sg_message_id": "7oluvMa2RWOXnZqU37dk0w.recvd-777bd474d9-srg9w-1-69B4857E-84.0",
+    "smtp-id": "<7oluvMa2RWOXnZqU37dk0w@geopod-ismtpd-28>",
+    "status": "4.2.2",
+    "timestamp": 1773438335,
+    "tls": 1,
+    "transaction_id": "9669",
+    "type": "blocked"
+  },
+  {
+    "aplent_id": "47fba88d-5334-4d73-bace-f460233c15bf",
+    "email": "luisa-794@hotmail.com",
+    "event": "delivered",
+    "factura_electronica_id": "",
+    "ip": "198.37.156.207",
+    "response": "250 2.6.0 <TADkfZwZQSybRlewVMLXUg@geopod-ismtpd-32> [InternalId=89283780169446, Hostname=CPVP152MB4526.LAMP152.PROD.OUTLOOK.COM] 46555 bytes in 0.545, 83.397 KB/sec Queued mail for delivery -> 250 2.1.5",
+    "sg_event_id": "ZGVsaXZlcmVkLTAtNDgxMTU5LVRBRGtmWndaUVN5YlJsZXdWTUxYVWctMA",
+    "sg_message_id": "TADkfZwZQSybRlewVMLXUg.recvd-6575b5f5b5-pzz5r-1-69B48577-65.0",
+    "smtp-id": "<TADkfZwZQSybRlewVMLXUg@geopod-ismtpd-32>",
+    "timestamp": 1773438330,
+    "tls": 1,
+    "transaction_id": "180279"
+  },
+  {
+    "aplent_id": "f0e427ae-e9fd-46c5-9b54-8bf82a3e73ff",
+    "email": "juandavidramirez@yopmail.com",
+    "event": "delivered",
+    "factura_electronica_id": "",
+    "ip": "149.72.231.5",
+    "response": "250 mail saved",
+    "sg_event_id": "ZGVsaXZlcmVkLTAtNDgxMTU5LWUtN2xrUVgzVEJxakd3Y05jdzdpb3ctMA",
+    "sg_message_id": "e-7lkQX3TBqjGwcNcw7iow.recvd-c545696f7-tz5mh-1-69B4857A-89.0",
+    "smtp-id": "<e-7lkQX3TBqjGwcNcw7iow@geopod-ismtpd-16>",
+    "timestamp": 1773438331,
+    "tls": 1,
+    "transaction_id": "4168007"
+  },
+  {
+    "aplent_id": "989abaf2-c79c-4bcb-9972-b2cc23b97b47",
+    "email": "gabyescobar52@gmail.com",
+    "event": "processed",
+    "factura_electronica_id": "1758",
+    "send_at": 0,
+    "sg_event_id": "cHJvY2Vzc2VkLTQ4MTE1OS03b2x1dk1hMlJXT1huWnFVMzdkazB3LTA",
+    "sg_message_id": "7oluvMa2RWOXnZqU37dk0w.recvd-777bd474d9-srg9w-1-69B4857E-84.0",
+    "smtp-id": "<7oluvMa2RWOXnZqU37dk0w@geopod-ismtpd-28>",
+    "timestamp": 1773438334,
+    "transaction_id": "9669"
+  }
+]
